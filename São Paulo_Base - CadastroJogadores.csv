@@ -1,4 +1,4 @@
-﻿Jogador,ID,Posição,Link,Ano,Status
+Jogador,ID,Posição,Link,Ano,Status
 Richard,123999,Goleiro,https://www.ogol.com.br/jogador/richard-/123999/competicoes,1991,Ativo
 Cleiton,215759,Lateral Esquerdo,https://www.ogol.com.br/jogador/cleiton/215759/competicoes,1992,Retirado
 Régis,137651,Meia,https://www.ogol.com.br/jogador/regis/137651/competicoes,1992,Ativo
@@ -321,7 +321,7 @@ Lucas Minhoca,842422,Zagueiro,https://www.ogol.com.br/jogador/lucas-silva/842422
 Newerton,684220,Atacante,https://www.ogol.com.br/jogador/newerton/684220/competicoes,2005,Ativo
 Azeez Balogun,957852,Atacante,https://www.ogol.com.br/jogador/azeez-balogun/957852/competicoes,2003,Ativo
 César Augusto,724923,Zagueiro,https://www.ogol.com.br/jogador/cesar-augusto/724923/competicoes,2003,Ativo
-Caio Lima,765001,Meia,https://www.ogol.com.br/jogador/caio/765001/competicoes,2006,Ativo
+Caio Lima,765001,Meia,https://www.ogol.com.br/jogador/caio/765001/competicoes,2006,Retirado
 Iba Ly,1179110,Volante,https://www.ogol.com.br/jogador/iba-ly/1179110/competicoes,2003,Ativo
 Felipe Preis,1009440,Goleiro,https://www.ogol.com.br/jogador/felipe-preis/1009440/competicoes,2005,Ativo
 Enzo Boer,764929,Meia,https://www.ogol.com.br/jogador/enzo-boer/764929/competicoes,2005,Ativo
@@ -545,3 +545,26 @@ Welber,768894,Lateral Direito,https://www.ogol.com.br/jogador/welber/768894/comp
 Samuel Lucas,1181595,Zagueiro,https://www.ogol.com.br/jogador/samuel-lucas/1181595/competicoes,2007,Ativo
 Cassinho,768914,Atacante,https://www.ogol.com.br/jogador/cassinho/768914/competicoes,2007,Ativo
 Renan,772925,Meia,https://www.ogol.com.br/jogador/renan/772925/competicoes,2008,Ativo
+Luiz Fernando,1189417,Lateral Direito,https://www.ogol.com.br/jogador/luiz-fernando/1189417/competicoes,2006,Ativo
+Davi Pena,1140361,Meia,https://www.ogol.com.br/jogador/davi-pena/1140361/competicoes,2009,Ativo
+Alisson Santana,1287312,Zagueiro,https://www.ogol.com.br/jogador/alisson-santana/1287312/competicoes,2008,Ativo
+Kevem Vitor,1045939,Volante,https://www.ogol.com.br/jogador/kevem-vitor/1045939/competicoes,2008,Ativo
+João Costa,2536005,Atacante,https://www.ogol.com.br/jogador/joao-costa/2536005/competicoes,2008,Ativo
+Marvin Ávila,1814546,Atacante,https://www.ogol.com.br/jogador/marvin-avila/1814546/competicoes,2008,Ativo
+Robert William,1139802,Atacante,https://www.ogol.com.br/jogador/robert-william/1139802/competicoes,2009,Ativo
+Nicolas Kauan,1351493,Atacante,https://www.ogol.com.br/jogador/nicolas-kauan/1351493/competicoes,2008,Ativo
+Léo Amaro,1058650,Meia,https://www.ogol.com.br/jogador/leo-amaro/1058650/competicoes,2008,Ativo
+Calci,1283608,Atacante,https://www.ogol.com.br/jogador/calci/1283608/competicoes,2008,Ativo
+Kaio Santos,1065657,Volante,https://www.ogol.com.br/jogador/kaio-santos/1065657/competicoes,2006,Ativo
+Guilherme Lino,1330829,Atacante,https://www.ogol.com.br/jogador/guilherme-lino/1330829/competicoes,2008,Ativo
+Kauã Daniel,1140030,Zagueiro,https://www.ogol.com.br/jogador/kaua-daniel/1140030/competicoes,2009,Ativo
+Thiago Moura,2523035,Zagueiro,https://www.ogol.com.br/jogador/thiago-moura/2523035/competicoes,2008,Ativo
+Geovanne,1047623,Lateral Esquerdo,https://www.ogol.com.br/jogador/geovanne/1047623/competicoes,2008,Ativo
+Guilherme Dias,1042238,Goleiro,https://www.ogol.com.br/jogador/guilherme-dias/1042238/competicoes,2007,Ativo
+João Soato,1047658,Goleiro,https://www.ogol.com.br/jogador/joao-soato/1047658/competicoes,2009,Ativo
+Demecse,3598418,Zagueiro,https://www.ogol.com.br/jogador/demecse/3598418/competicoes,2008,Ativo
+Carlos Andrey,2523038,Zagueiro,https://www.ogol.com.br/jogador/carlos-andrey/2523038/competicoes,2008,Ativo
+Pedro Henrique,1025861,Meia,https://www.ogol.com.br/jogador/pedro-henrique/1025861/competicoes,2008,Ativo
+Gustavo Zabarelli,772951,Meia,https://www.ogol.com.br/jogador/gustavo-zabarelli/772951/competicoes,2009,Ativo
+Fred,1495476,Meia,https://www.ogol.com.br/jogador/fred/1495476/competicoes,2008,Ativo
+Dudu,1302356,Meia,https://www.ogol.com.br/jogador/dudu/1302356/competicoes,2008,Ativo

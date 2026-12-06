@@ -1,4 +1,4 @@
-﻿Jogador,ID,Competição,Participações,Títulos,Jogos,Vitórias,Empates,Derrotas
+Jogador,ID,Competição,Participações,Títulos,Jogos,Vitórias,Empates,Derrotas
 Cleiton,215759,Campeonato Baiano,1,0,3,0,0,3
 Cleiton,215759,Campeonato Mineiro,1,0,1,0,1,0
 Cleiton,215759,Campeonato Paulista,1,0,6,0,4,2
@@ -247,20 +247,8 @@ Lucas Minhoca,842422,Campeonato Goiano Sub-20,1,0,8,4,1,3
 Lucas Minhoca,842422,Campeonato Catarinense Divisão Especial,1,0,7,1,1,5
 Lucas Minhoca,842422,Paulista A2,2,0,4,1,2,1
 Lucas Minhoca,842422,Copa São Paulo de Futebol Júnior,2,0,10,3,5,2
-Caio Lima,765001,Campeonato Paulista Sub-15,1,0,15,8,4,3
-Caio Lima,765001,Campeonato Paulista Sub-20,2,0,7,5,0,2
-Caio Lima,765001,Paulista Sub-17,1,0,2,1,1,0
 Eric,1003254,Paulista Sub-17,1,0,4,4,0,0
 Eric,1003254,Campeonato Paulista Sub-20,1,0,1,1,0,0
-Nicolas Borges,944170,Campeonato Paulista Sub-20,1,0,3,3,0,0
-Nicolas Borges,944170,Paulista Sub-17,1,0,22,14,4,4
-Nicolas Borges,944170,Campeonato Gaúcho Sub-20,2,0,9,7,1,1
-Nicolas Borges,944170,Campeonato Gaúcho Juvenil A,1,1,14,10,4,0
-Nicolas Borges,944170,Copa Federação Gaúcha de Futebol,1,0,4,3,0,1
-Nicolas Borges,944170,Copa do Brasil Sub-20,1,0,1,0,1,0
-Nicolas Borges,944170,Copa São Paulo de Futebol Júnior,1,0,1,1,0,0
-Nicolas Borges,944170,Brasileiro Sub-17,1,0,10,7,2,1
-Nicolas Borges,944170,Campeonato Brasileiro de Aspirantes,1,0,1,0,0,1
 Bernardo,1183681,Paulista Sub-17,1,0,19,13,4,2
 Bernardo,1183681,Campeonato Paulista Sub-20,1,0,16,14,2,0
 Bernardo,1183681,Brasileiro Sub-20,1,0,12,3,2,7
@@ -1171,8 +1159,6 @@ Pedro Gustavo,998848,Campeonato Paulista Sub-20,2,0,14,5,4,5
 Pedro Gustavo,998848,Copa Santa Catarina Sub 21,1,1,3,3,0,0
 Pedro Gustavo,998848,Copa São Paulo de Futebol Júnior,1,0,5,3,1,1
 Pedro Gustavo,998848,Brasileiro Sub-17,1,0,6,1,1,4
-Arnold Cotito,1815463,Campeonato Paulista Sub-20,2,0,3,2,0,1
-Arnold Cotito,1815463,Liga Peruana,1,0,1,1,0,0
 Basile,1005764,Campeonato Paulista Sub-20,1,0,14,13,1,0
 Basile,1005764,Paulista Sub-17,2,0,16,8,3,5
 Basile,1005764,Brasileiro Sub-20,2,0,13,3,2,8
@@ -1180,322 +1166,18 @@ Basile,1005764,Copa São Paulo de Futebol Júnior,1,0,1,0,0,1
 Basile,1005764,Brasileiro Sub-17,2,0,16,8,3,5
 Basile,1005764,Campeonato Mineiro Júnior,1,0,9,5,3,1
 Basile,1005764,Copa do Brasil Sub-20,1,1,2,1,0,1
-Felipe Oliveira,765057,Campeonato Paulista Sub-15,1,0,15,9,4,2
-Felipe Oliveira,765057,Paulista Sub-17,2,0,17,11,4,2
-Felipe Oliveira,765057,Campeonato Paulista Sub-20,2,0,29,20,6,3
-Felipe Oliveira,765057,Brasileiro Sub-20,2,0,28,11,8,9
-Felipe Oliveira,765057,Copa São Paulo de Futebol Júnior,2,1,7,6,0,1
-Felipe Oliveira,765057,Copa do Brasil Sub-20,2,2,8,7,0,1
-Felipe Oliveira,765057,Brasileiro Sub-17,2,0,9,3,3,3
-Guilherme Batista,765050,Mundial Sub-17,1,0,3,3,0,0
-Guilherme Batista,765050,Campeonato Paulista Sub-15,1,0,16,9,4,3
-Guilherme Batista,765050,Campeonato Paulista Sub-20,2,0,18,15,0,3
-Guilherme Batista,765050,Paulista Sub-17,2,0,19,11,4,4
-Guilherme Batista,765050,Brasileiro Sub-20,2,0,21,7,6,8
-Guilherme Batista,765050,Copa São Paulo de Futebol Júnior,1,0,2,0,1,1
-Guilherme Batista,765050,Brasileiro Sub-17,2,0,10,7,0,3
-Guilherme Batista,765050,Copa do Brasil Sub-20,1,1,1,0,0,1
-Guilherme Reis,973323,Campeonato Gaúcho Sub-20,1,0,5,2,1,2
-Guilherme Reis,973323,Campeonato Paulista Sub-20,3,0,22,11,8,3
-Guilherme Reis,973323,Paulista Sub-17,1,0,10,5,2,3
-Guilherme Reis,973323,Brasileiro Sub-20,2,0,11,5,3,3
-Guilherme Reis,973323,Copa do Brasil Sub-20,2,2,12,7,3,2
-Guilherme Reis,973323,Copa São Paulo de Futebol Júnior,2,1,12,8,2,2
-Guilherme Reis,973323,Brasileiro Sub-17,1,0,3,1,1,1
-Henrique Carmo,890220,Campeonato Brasileiro,2,0,4,1,1,2
-Henrique Carmo,890220,Campeonato Paulista,1,0,1,0,1,0
-Henrique Carmo,890220,Campeonato Paulista Sub-15,1,0,19,12,4,3
-Henrique Carmo,890220,Paulista Sub-17,2,0,21,14,5,2
-Henrique Carmo,890220,Campeonato Paulista Sub-20,2,0,4,1,1,2
-Henrique Carmo,890220,Brasileiro Sub-20,2,0,9,4,3,2
-Henrique Carmo,890220,Copa São Paulo de Futebol Júnior,1,0,5,3,1,1
-Henrique Carmo,890220,Brasileiro Sub-17,1,0,14,9,3,2
-Henrique Carmo,890220,Liga Russa,1,0,9,6,0,3
-Henrique Carmo,890220,Copa Libertadores,1,0,2,1,1,0
-Henrique Carmo,890220,Taça da Rússia,1,0,2,1,1,0
-João Pedro,907054,Paulista Sub-17,2,0,44,26,11,7
-João Pedro,907054,Campeonato Paulista Sub-20,2,0,25,18,6,1
-João Pedro,907054,Brasileiro Sub-20,2,0,24,7,8,9
-João Pedro,907054,Copa do Brasil Sub-20,2,2,16,11,3,2
-João Pedro,907054,Copa São Paulo de Futebol Júnior,1,1,7,6,1,0
-João Pedro,907054,Brasileiro Sub-17,1,0,13,8,3,2
-Kauê Alves,1181322,Paulista Sub-17,1,0,19,13,4,2
-Kauê Alves,1181322,Campeonato Paulista Sub-20,2,0,19,13,3,3
-Kauê Alves,1181322,Brasileiro Sub-20,1,0,13,5,4,4
-Kauê Alves,1181322,Copa do Brasil Sub-20,1,1,7,5,2,0
-Kauê Alves,1181322,Copa São Paulo de Futebol Júnior,2,1,8,5,1,2
-Kauê Alves,1181322,Brasileiro Sub-17,1,0,13,8,3,2
-Kauê Alves,1181322,Segunda Liga Portuguesa,1,0,12,2,2,8
-Kauê Alves,1181322,Liga 3,1,0,13,7,4,2
-Lucas Ferreira,892613,Campeonato Paulista Sub-15,1,0,18,11,4,3
-Lucas Ferreira,892613,Campeonato Paulista,1,0,3,1,2,0
-Lucas Ferreira,892613,Campeonato Paulista Sub-20,2,0,25,17,3,5
-Lucas Ferreira,892613,Paulista Sub-17,1,0,18,10,5,3
-Lucas Ferreira,892613,Brasileiro Sub-20,2,0,18,6,3,9
-Lucas Ferreira,892613,Copa do Brasil Sub-20,1,1,7,6,1,0
-Lucas Ferreira,892613,Copa São Paulo de Futebol Júnior,2,1,14,11,1,2
-Lucas Ferreira,892613,Brasileiro Sub-17,1,0,13,9,2,2
-Lucas Ferreira,892613,Liga Ucraniana,1,0,9,7,1,1
-Lucas Ferreira,892613,Brasileirão,1,0,13,3,6,4
-Lucas Ferreira,892613,Copa do Brasil,1,0,2,2,0,0
-Lucas Ferreira,892613,Copa Libertadores,1,0,5,3,2,0
-Lucas Ferreira,892613,Liga Conferência,1,0,6,4,1,1
-Lucas Ferreira,892613,Liga Conferência (Qualificação),1,0,2,1,1,0
-Lucas Ferreira,892613,Taça da Ucrânia,1,0,1,1,0,0
-Lucas Loss,890217,Campeonato Paulista Sub-15,1,0,16,9,4,3
-Lucas Loss,890217,Campeonato Paulista Sub-20,3,0,29,23,4,2
-Lucas Loss,890217,Paulista Sub-17,2,0,43,30,8,5
-Lucas Loss,890217,Brasileiro Sub-20,2,0,26,6,9,11
-Lucas Loss,890217,Copa do Brasil Sub-20,1,1,6,4,2,0
-Lucas Loss,890217,Copa São Paulo de Futebol Júnior,2,1,13,10,2,1
-Lucas Loss,890217,Brasileiro Sub-17,2,0,19,9,3,7
-Luciano,905964,Campeonato Paulista Sub-15,1,0,2,2,0,0
-Luciano,905964,Paulista Sub-17,2,0,23,16,4,3
-Luciano,905964,Campeonato Paulista Sub-20,2,0,13,9,3,1
-Luciano,905964,Brasileiro Sub-17,2,0,7,3,0,4
-Luciano,905964,Campeonato Brasileiro Sub-20,2,0,4,3,1,0
-Luciano,905964,Copinha,1,1,1,1,0,0
-Luis Osorio,974342,Campeonato Paulista Sub-20,3,0,29,21,6,2
-Luis Osorio,974342,Paulista Sub-17,2,0,26,13,8,5
-Luis Osorio,974342,Brasileiro Sub-20,2,0,19,5,5,9
-Luis Osorio,974342,Copa São Paulo de Futebol Júnior,2,1,8,7,0,1
-Luis Osorio,974342,Copa do Brasil Sub-20,2,2,11,7,2,2
-Luis Osorio,974342,Brasileiro Sub-17,1,0,11,7,3,1
-Marques Rickelme,1005763,Campeonato Paulista Sub-20,2,0,17,10,5,2
-Marques Rickelme,1005763,Paulista Sub-17,2,0,21,14,5,2
-Marques Rickelme,1005763,Copa do Brasil Sub-20,2,2,9,6,2,1
-Marques Rickelme,1005763,Brasileiro Sub-17,2,0,16,9,2,5
-Marques Rickelme,1005763,Campeonato Brasileiro Sub-20,1,0,5,1,2,2
-Ryan Felipe,974297,Paulista Sub-17,2,0,44,30,7,7
-Ryan Felipe,974297,Campeonato Paulista Sub-20,1,0,9,8,1,0
-Ryan Felipe,974297,Campeonato Mineiro Júnior,2,0,14,9,3,2
-Ryan Felipe,974297,Brasileiro Sub-20,2,0,15,2,8,5
-Ryan Felipe,974297,Brasileiro Sub-17,1,0,1,0,1,0
-Ryan Felipe,974297,Campeonato Brasileiro de Aspirantes,1,0,7,1,3,3
-Ryan Felipe,974297,Copa do Brasil Sub-20,1,0,1,1,0,0
-Ryan Francisco,986884,Paulista Sub-17,2,0,25,17,6,2
-Ryan Francisco,986884,Campeonato Paulista,1,0,4,1,2,1
-Ryan Francisco,986884,Campeonato Brasileiro,2,0,9,0,4,5
-Ryan Francisco,986884,Campeonato Paulista Sub-15,1,0,16,10,4,2
-Ryan Francisco,986884,Copa do Brasil Sub-20,1,1,8,6,2,0
-Ryan Francisco,986884,Campeonato Paulista Sub-20,2,0,23,15,3,5
-Ryan Francisco,986884,Brasileiro Sub-20,2,0,21,7,5,9
-Ryan Francisco,986884,Copa São Paulo de Futebol Júnior,2,1,14,10,2,2
-Ryan Francisco,986884,Brasileiro Sub-17,1,0,14,9,3,2
-Ryan Francisco,986884,Copa do Brasil,1,0,2,2,0,0
-Ryan Francisco,986884,Copa Libertadores,1,0,1,1,0,0
-Samuel,1031991,Campeonato Paranaense Sub-17,2,0,17,4,5,8
-Samuel,1031991,Campeonato Paulista Sub-20,1,0,5,2,2,1
-Samuel,1031991,Paranaense 2ª Divisão,2,0,13,5,4,4
-Samuel,1031991,Copa São Paulo de Futebol Júnior,1,1,7,6,1,0
-Samuel,1031991,Copa do Brasil Sub-20,2,1,10,7,2,1
-Samuel,1031991,Campeonato Brasileiro Sub-20,1,0,14,7,3,4
-Samuel,1031991,Copa Rio Sub-20,1,0,5,2,3,0
-Samuel,1031991,Campeonato Carioca Sub-20,1,0,13,7,5,1
-William Gomes,890221,Campeonato Paulista,2,0,2,1,1,0
-William Gomes,890221,Campeonato Brasileiro,2,0,14,3,1,10
-William Gomes,890221,Copa do Brasil,1,0,1,1,0,0
-William Gomes,890221,Copa Libertadores,1,0,3,1,2,0
-William Gomes,890221,Campeonato Paulista Sub-15,1,0,16,9,4,3
-William Gomes,890221,Campeonato Paulista Sub-20,1,0,4,1,0,3
-William Gomes,890221,Paulista Sub-17,2,0,41,28,9,4
-William Gomes,890221,Brasileiro Sub-20,2,0,7,1,3,3
-William Gomes,890221,Copa São Paulo de Futebol Júnior,1,0,2,1,0,1
-William Gomes,890221,Jogos Amistosos Clubes,1,0,4,1,2,1
-William Gomes,890221,Torneio de Montaigu,1,1,2,2,0,0
-William Gomes,890221,Brasileiro Sub-17,2,0,23,11,3,9
-William Gomes,890221,Campeonato Português,2,0,19,13,3,3
-William Gomes,890221,Taça de Portugal,1,0,3,3,0,0
-William Gomes,890221,Taça da Liga,1,0,1,0,0,1
-William Gomes,890221,Segunda Liga Portuguesa,1,0,1,0,0,1
-William Gomes,890221,Liga Europa,2,0,6,3,1,2
-William Gomes,890221,Mundial de Clubes,1,0,2,0,1,1
-Gustavo Miranda,981373,Copa do Brasil Sub-17,1,0,8,3,3,2
-Gustavo Miranda,981373,Campeonato Paulista Sub-15,1,0,17,12,3,2
-Gustavo Miranda,981373,Paulista Sub-17,1,0,23,18,1,4
-Gustavo Miranda,981373,Copa São Paulo de Futebol Júnior,1,1,2,2,0,0
-Gustavo Miranda,981373,Brasileiro Sub-17,1,0,8,2,2,4
-Gustavo Miranda,981373,Campeonato Paulista Sub-20,1,0,6,5,0,1
-Gustavo Miranda,981373,Campeonato Brasileiro Sub-20,1,0,2,1,1,0
-Hugo Martins,981371,Copa do Brasil Sub-17,1,0,8,3,3,2
-Hugo Martins,981371,Campeonato Paulista Sub-15,1,0,19,15,3,1
-Hugo Martins,981371,Paulista Sub-17,2,0,23,17,1,5
-Hugo Martins,981371,Copa São Paulo de Futebol Júnior,1,1,2,2,0,0
-Hugo Martins,981371,Brasileiro Sub-17,1,0,9,3,2,4
-Hugo Martins,981371,Campeonato Paulista Sub-20,1,0,15,9,4,2
-Hugo Martins,981371,Campeonato Brasileiro Sub-20,1,0,6,1,3,2
-Igor Felisberto,772880,Copa do Brasil Sub-17,1,0,2,0,1,1
-Igor Felisberto,772880,Campeonato Paulista Sub-15,1,0,23,18,3,2
-Igor Felisberto,772880,Paulista Sub-17,2,0,20,14,5,1
-Igor Felisberto,772880,Campeonato Paulista Sub-20,3,0,37,24,9,4
-Igor Felisberto,772880,Brasileiro Sub-20,2,0,32,11,9,12
-Igor Felisberto,772880,Copa do Brasil Sub-20,2,2,14,10,2,2
-Igor Felisberto,772880,Copa São Paulo de Futebol Júnior,2,1,6,4,1,1
-Igor Felisberto,772880,Brasileiro Sub-17,2,0,14,10,2,2
-Igor Felisberto,772880,Amistosos Seleções,1,0,2,2,0,0
-Igor Felisberto,772880,,0,0,0,0,0,0
-Igão,768899,Campeonato Brasileiro,1,0,1,0,0,1
-Igão,768899,Copa do Brasil Sub-17,1,0,8,3,3,2
-Igão,768899,Campeonato Paulista Sub-15,2,0,40,29,6,5
-Igão,768899,Paulista Sub-17,3,0,28,18,3,7
-Igão,768899,Copa do Brasil Sub-20,2,2,2,1,1,0
-Igão,768899,Copa São Paulo de Futebol Júnior,1,0,1,0,1,0
-Igão,768899,Brasileiro Sub-17,1,0,4,1,2,1
-Igão,768899,Campeonato Brasileiro Sub-20,1,0,11,4,3,4
-Igão,768899,Campeonato Paulista Sub-20,1,0,12,8,3,1
-João Nazari,890216,Copa do Brasil Sub-17,1,0,8,3,3,2
-João Nazari,890216,Campeonato Paulista Sub-15,2,0,23,18,3,2
-João Nazari,890216,Paulista Sub-17,1,0,19,13,2,4
-João Nazari,890216,Copa São Paulo de Futebol Júnior,1,1,1,1,0,0
-João Nazari,890216,Brasileiro Sub-17,1,0,9,3,2,4
-João Nazari,890216,Campeonato Paulista Sub-20,1,0,4,3,0,1
-João Nazari,890216,Campeonato Brasileiro Sub-20,1,0,1,0,1,0
-Lucca Marques,768903,Copa do Brasil Sub-17,1,0,8,3,3,2
-Lucca Marques,768903,Campeonato Paulista Sub-20,2,0,9,4,4,1
-Lucca Marques,768903,Campeonato Paulista Sub-15,1,0,24,18,4,2
-Lucca Marques,768903,Paulista Sub-17,2,0,35,26,3,6
-Lucca Marques,768903,Brasileiro Sub-20,2,0,10,3,3,4
-Lucca Marques,768903,Copa São Paulo de Futebol Júnior,1,1,8,7,1,0
-Lucca Marques,768903,Copa do Brasil Sub-20,2,2,9,6,3,0
-Lucca Marques,768903,Brasileiro Sub-17,2,0,15,9,4,2
-Lucca Marques,768903,Brasileirão,1,0,8,3,0,5
-Lucca Marques,768903,Copa Libertadores,1,0,2,0,1,1
-Pedro Bezerra,768910,Copa do Brasil Sub-17,1,0,7,3,3,1
-Pedro Bezerra,768910,Campeonato Paulista Sub-15,1,0,8,6,1,1
-Pedro Bezerra,768910,Paulista Sub-17,1,0,24,18,2,4
-Pedro Bezerra,768910,Copa do Brasil Sub-20,2,2,7,3,2,2
-Pedro Bezerra,768910,Copa São Paulo de Futebol Júnior,1,1,5,5,0,0
-Pedro Bezerra,768910,Brasileiro Sub-17,1,0,8,3,2,3
-Pedro Bezerra,768910,Campeonato Brasileiro Sub-20,1,0,1,1,0,0
-Pedro Bezerra,768910,Campeonato Paulista Sub-20,1,0,16,10,5,1
-Pedro Ferreira,768915,Copa do Brasil Sub-17,1,0,8,3,3,2
-Pedro Ferreira,768915,Campeonato Paulista Sub-15,1,0,23,17,4,2
-Pedro Ferreira,768915,Paulista Sub-17,2,0,36,27,3,6
-Pedro Ferreira,768915,Copa do Brasil Sub-20,2,2,7,4,2,1
-Pedro Ferreira,768915,Copa São Paulo de Futebol Júnior,1,1,6,6,0,0
-Pedro Ferreira,768915,Brasileiro Sub-17,2,0,12,5,3,4
-Pedro Ferreira,768915,Campeonato Brasileiro Sub-20,1,0,18,6,6,6
-Pedro Ferreira,768915,Brasileirão,1,0,2,1,0,1
-Pedro Ferreira,768915,Campeonato Paulista Sub-20,1,0,18,12,5,1
-Tetê,768911,Copa do Brasil Sub-17,1,0,7,3,2,2
-Tetê,768911,Paulista Sub-17,2,0,24,17,2,5
-Tetê,768911,Copa São Paulo de Futebol Júnior,1,1,6,6,0,0
-Tetê,768911,Brasileiro Sub-17,2,0,10,4,2,4
-Tetê,768911,Campeonato Paulista Sub-20,1,0,13,10,2,1
-Tetê,768911,Campeonato Brasileiro Sub-20,1,0,14,5,4,5
-Tetê,768911,Copa do Brasil Sub-20,1,1,7,4,1,2
-Djhordney,1183767,Paulista Sub-17,2,0,27,17,6,4
-Djhordney,1183767,Campeonato Paulista Sub-20,2,0,22,14,7,1
-Djhordney,1183767,Brasileiro Sub-17,1,0,12,9,2,1
-Djhordney,1183767,Campeonato Brasileiro Sub-20,1,0,17,6,5,6
-Djhordney,1183767,Copa do Brasil Sub-20,1,1,7,5,1,1
-Isac Silva,975401,Campeonato Paulista,1,0,1,0,0,1
-Isac Silva,975401,Campeonato Brasileiro Sub-20,3,0,26,6,10,10
-Isac Silva,975401,Copa do Brasil Sub-20,1,1,8,5,1,2
-Isac Silva,975401,Copinha,2,0,9,7,0,2
-Isac Silva,975401,Copa do Brasil Sub-17,1,0,7,4,2,1
-Isac Silva,975401,Paulista Sub-17,2,0,18,9,5,4
-Isac Silva,975401,Campeonato Paulista Sub-20,3,0,37,23,9,5
-Isac Silva,975401,Campeonato Pernambucano Sub-20,1,1,2,2,0,0
-Isac Silva,975401,Brasileiro Sub-17,2,0,12,5,1,6
-Isac Silva,975401,Sul-Americano Sub-17,1,1,1,1,0,0
-Matheus Ferreira,966417,Campeonato Brasileiro Sub-20,1,0,16,6,4,6
-Matheus Ferreira,966417,Copa do Brasil Sub-20,3,1,8,5,2,1
-Matheus Ferreira,966417,Copinha,2,0,8,5,2,1
-Matheus Ferreira,966417,Mundial Sub-17,1,0,3,3,0,0
-Matheus Ferreira,966417,Copa do Brasil Sub-17,2,0,14,10,1,3
-Matheus Ferreira,966417,Campeonato Carioca Sub-17,2,1,16,12,2,2
-Matheus Ferreira,966417,Campeonato Carioca Sub-20,3,2,20,11,8,1
-Matheus Ferreira,966417,Campeonato Paulista Sub-20,1,0,14,9,5,0
-Matheus Ferreira,966417,Copa Rio Sub-17,2,1,11,7,3,1
-Matheus Ferreira,966417,Torneio Otávio Pinto Guimarães,1,0,1,1,0,0
-Matheus Ferreira,966417,Brasileiro Sub-17,1,0,8,3,3,2
-Matheus Ferreira,966417,Campeonato Brasileiro de Aspirantes,1,0,3,0,2,1
-Matheus Ferreira,966417,Sul-Americano Sub-17,1,1,7,5,2,0
-Nicolas Bosshardt,768895,Campeonato Brasileiro Sub-20,1,0,10,4,4,2
-Nicolas Bosshardt,768895,Brasileirão,1,0,1,0,0,1
-Nicolas Bosshardt,768895,Copa do Brasil Sub-20,1,1,6,5,1,0
-Nicolas Bosshardt,768895,Copa do Brasil Sub-17,1,0,7,2,3,2
-Nicolas Bosshardt,768895,Campeonato Paulista Sub-15,1,0,26,20,4,2
-Nicolas Bosshardt,768895,Campeonato Paulista Sub-20,1,0,16,11,5,0
-Nicolas Bosshardt,768895,Paulista Sub-17,2,0,29,22,2,5
-Nicolas Bosshardt,768895,Brasileiro Sub-17,1,0,8,3,2,3
 Abner,2823466,Paulista Sub-23 Segunda Divisão,1,0,3,1,0,2
-Matheus Menezes,1217479,Campeonato Gaúcho Sub-20,1,1,9,7,0,2
-Matheus Menezes,1217479,Campeonato Paulista Sub-20,1,0,18,14,2,2
-Matheus Menezes,1217479,Campeonato Catarinense Juvenil,1,0,14,4,6,4
-Matheus Menezes,1217479,Campeonato Brasileiro Sub-20,1,0,10,4,3,3
-Matheus Menezes,1217479,Copa do Brasil Sub-20,1,1,6,4,0,2
-Juan Potes,1522179,Campeonato Paulista Sub-20,1,0,21,13,6,2
-Juan Potes,1522179,Liga Colombiana Finalización,1,0,1,0,0,1
-Juan Potes,1522179,Campeonato Brasileiro Sub-20,1,0,7,2,4,1
-Juan Potes,1522179,Copa do Brasil Sub-20,1,1,6,3,1,2
-Enzo Juan,970320,Copa do Brasil Sub-17,1,0,5,1,3,1
-Enzo Juan,970320,Campeonato Paulista Sub-15,1,0,24,19,3,2
-Enzo Juan,970320,Campeonato Paulista Sub-20,1,0,13,9,2,2
-Enzo Juan,970320,Paulista Sub-17,1,0,9,8,0,1
-Enzo Juan,970320,Campeonato Brasileiro Sub-20,1,0,7,3,3,1
-Felipe Carneiro,770014,Copa do Brasil Sub-17,1,0,7,2,3,2
-Felipe Carneiro,770014,Paulista Sub-17,2,0,28,24,1,3
-Felipe Carneiro,770014,Campeonato Paulista Sub-15,1,0,25,20,3,2
-Felipe Carneiro,770014,Campeonato Paulista Sub-20,1,0,7,4,2,1
-Felipe Carneiro,770014,Brasileiro Sub-17,1,0,5,1,1,3
-Felipe Carneiro,770014,Campeonato Brasileiro Sub-20,1,0,1,1,0,0
-Lucyan,969568,Copa do Nordeste,1,1,1,0,0,1
-Lucyan,969568,Campeonato Carioca,1,2,2,0,2,0
-Lucyan,969568,Campeonato Brasileiro Sub-20,2,0,23,10,2,11
-Lucyan,969568,Copinha,1,0,5,3,1,1
-Lucyan,969568,Copa do Brasil Sub-20,2,1,7,5,0,2
-Lucyan,969568,Copa do Brasil Sub-17,1,0,3,1,0,2
-Lucyan,969568,Campeonato Paulista Sub-20,1,0,1,1,0,0
-Lucyan,969568,Campeonato Carioca Sub-20,1,0,7,4,2,1
-Lucyan,969568,Campeonato Carioca Sub-17,2,0,20,10,4,6
-Lucyan,969568,Campeonato Baiano Sub-20,1,1,5,5,0,0
-Lucyan,969568,Copa Rio Sub-17,1,1,13,9,2,2
-Lucyan,969568,Recopa Carioca Sub-17,1,0,1,0,0,1
-Lucyan,969568,Brasileiro Sub-17,2,0,19,7,5,7
-Lucyan,969568,Copa Libertadores Sub-20,1,1,5,5,0,0
 Otávio Polin,768918,Copa do Brasil Sub-17,1,0,8,3,3,2
 Otávio Polin,768918,Paulista Sub-17,2,0,26,19,2,5
 Otávio Polin,768918,Campeonato Paulista Sub-15,1,0,26,20,4,2
 Otávio Polin,768918,Campeonato Paulista Sub-20,1,0,5,3,1,1
 Otávio Polin,768918,Brasileiro Sub-17,1,0,8,3,2,3
 Otávio Polin,768918,Campeonato Brasileiro Sub-20,1,0,1,0,0,1
-Samuel Monteiro,905965,Copa do Brasil Sub-17,1,0,7,3,2,2
-Samuel Monteiro,905965,Campeonato Paulista Sub-20,1,0,6,5,1,0
-Samuel Monteiro,905965,Campeonato Paulista Sub-15,2,0,31,22,6,3
-Samuel Monteiro,905965,Paulista Sub-17,2,0,30,24,2,4
-Samuel Monteiro,905965,Brasileiro Sub-17,2,0,7,2,1,4
-Samuel Monteiro,905965,Campeonato Brasileiro Sub-20,1,0,2,2,0,0
-Samuel Monteiro,905965,Copa do Brasil Sub-20,1,1,1,1,0,0
-Angelo,772923,Mundial Sub-17,1,0,8,3,5,0
-Angelo,772923,Copa do Brasil Sub-17,2,0,11,4,4,3
-Angelo,772923,Campeonato Paulista Sub-15,2,0,26,14,5,7
-Angelo,772923,Campeonato Paulista Sub-20,1,0,4,3,0,1
-Angelo,772923,Paulista Sub-17,2,0,18,15,1,2
-Angelo,772923,Brasileiro Sub-17,2,0,14,7,3,4
-Angelo,772923,Sul-Americano Sub-17,1,1,6,4,2,0
-Angelo,772923,Amistosos Seleções,1,0,2,2,0,0
-Henrique Bell,970312,Copa do Brasil Sub-17,1,0,1,1,0,0
-Henrique Bell,970312,Paulista Sub-17,1,0,16,15,1,0
-Henrique Bell,970312,Campeonato Paulista Sub-15,1,0,17,13,3,1
-Henrique Bell,970312,Campeonato Paulista Sub-20,1,0,3,2,1,0
-Henrique Bell,970312,Brasileiro Sub-17,1,0,1,1,0,0
-Henrique Bell,970312,Campeonato Brasileiro Sub-20,1,0,1,1,0,0
 Caique Takada,770012,Paulista Sub-17,2,0,33,24,4,5
 Caique Takada,770012,Campeonato Paulista Sub-15,1,0,17,12,3,2
 Caique Takada,770012,Campeonato Paulista Sub-20,1,0,3,2,1,0
 Caique Takada,770012,Brasileiro Sub-17,2,0,9,5,1,3
 Caique Takada,770012,Campeonato Brasileiro Sub-20,1,0,2,0,0,2
-Kaio Santos,1065657,Campeonato Carioca Sub-17,1,0,5,3,0,2
-Kaio Santos,1065657,Campeonato Carioca Sub-20,1,0,5,2,2,1
-Kaio Santos,1065657,Campeonato Paulista Sub-20,1,0,4,1,3,0
-Kaio Santos,1065657,Copa Rio Sub-20,2,2,7,7,0,0
-Kaio Santos,1065657,Copa Rio Sub-17,1,0,3,2,1,0
-Kaio Santos,1065657,Torneio Otávio Pinto Guimarães,2,1,5,4,1,0
-Kaio Santos,1065657,Campeonato Brasileiro Sub-20,2,0,4,1,2,1
-Kaio Santos,1065657,Copinha,1,0,6,5,0,1
-Kaio Santos,1065657,Copa do Brasil Sub-20,1,1,2,1,0,1
 Thierry Henry,765055,Copa do Brasil Sub-17,1,0,8,3,3,2
 Thierry Henry,765055,Paulista Sub-17,2,0,21,16,2,3
 Thierry Henry,765055,Campeonato Paulista Sub-15,2,0,35,27,5,3
@@ -1508,19 +1190,11 @@ Welber,768894,Paulista Sub-17,1,0,13,12,0,1
 Welber,768894,Brasileiro Sub-17,1,0,1,0,1,0
 Welber,768894,Amistosos Seleções,1,0,1,0,0,1
 Welber,768894,Torneio de toulon,1,0,5,0,0,5
-Samuel Lucas,1181595,Paulista Sub-17,2,0,24,14,5,5
-Samuel Lucas,1181595,Campeonato Paulista Sub-20,1,0,1,1,0,0
-Samuel Lucas,1181595,Brasileiro Sub-17,1,0,4,1,0,3
 Cassinho,768914,Copa do Brasil Sub-17,1,0,1,0,1,0
 Cassinho,768914,Paulista Sub-17,1,0,19,15,2,2
 Cassinho,768914,Campeonato Paulista Sub-15,1,0,12,11,1,0
 Cassinho,768914,Campeonato Paulista Sub-20,1,0,1,0,1,0
 Cassinho,768914,Brasileiro Sub-17,1,0,2,2,0,0
-Renan,772925,Copa do Brasil Sub-17,1,0,7,4,2,1
-Renan,772925,Paulista Sub-17,1,0,14,9,3,2
-Renan,772925,Campeonato Paulista Sub-15,1,0,21,10,6,5
-Renan,772925,Campeonato Paulista Sub-20,1,0,1,1,0,0
-Renan,772925,Brasileiro Sub-17,1,0,19,8,5,6
 Andrey,131465,Mundial Sub-17,1,1,4,4,0,0
 Andrey,131465,Paulista A2,1,1,7,5,2,0
 Andrey,131465,Paulista A3,4,0,62,30,15,17
@@ -2624,7 +2298,7 @@ Mauricio Antonio,137649,AFC Champions League Elite,2,1,12,6,3,3
 Mauricio Antonio,137649,U21 Premier League International Cup,1,0,1,0,0,1
 Mauricio Antonio,137649,Taça Suruga Bank,1,1,1,1,0,0
 Mauricio Antonio,137649,Brasileirão Série C,1,0,16,7,5,4
-Mauricio Antonio,137649,Campeonato Paulista ,1,0,6,3,2,1
+Mauricio Antonio,137649,Campeonato Paulista,1,0,6,3,2,1
 Pablo,215758,Campeonato Mineiro,1,0,2,0,2,0
 Pablo,215758,Campeonato Paulista,1,0,5,2,2,1
 Pablo,215758,Brasileiro Série D,3,0,15,5,6,4
@@ -2854,7 +2528,7 @@ Tiago Moura,289197,Copa São Paulo de Futebol Júnior,1,0,3,1,0,2
 Tiago Moura,289197,Coupe de France,1,0,2,1,0,1
 Tiago Moura,289197,National 2,3,0,28,12,6,10
 Tiago Moura,289197,Copa do Brasil,1,0,2,0,2,0
-Tiago Moura,289197,Baiano 2ª Divisão ,1,0,6,5,0,1
+Tiago Moura,289197,Baiano 2ª Divisão,1,0,6,5,0,1
 Ademilson,201328,Campeonato Paulista,5,0,38,18,8,12
 Ademilson,201328,Liga Japonesa,6,0,154,70,36,48
 Ademilson,201328,Campeonato Brasileiro,3,0,59,26,14,19
@@ -2968,7 +2642,7 @@ Lucas Douglas,238270,Copa Paulista,9,1,96,45,36,15
 Lucas Douglas,238270,Liga Coreana,1,0,14,5,7,2
 Lucas Douglas,238270,Copinha,1,0,1,0,0,1
 Lucas Douglas,238270,AFC Champions League Elite,1,0,4,2,1,1
-Lucas Douglas,238270,Campeonato Paulista ,1,0,4,2,0,2
+Lucas Douglas,238270,Campeonato Paulista,1,0,4,2,0,2
 Lucas Douglas,238270,Copa do Brasil,1,0,2,1,0,1
 Lucas Douglas,238270,Paulista Sub-17,1,0,8,3,3,2
 Lucas Possignolo,238340,Liga Portuguesa,5,0,133,32,37,64
@@ -3692,7 +3366,7 @@ Everton Galdino,437268,Campeonato Catarinense,1,0,4,2,1,1
 Everton Galdino,437268,Campeonato Gaúcho,2,2,19,12,5,2
 Everton Galdino,437268,Recopa Gaúcha,1,1,1,0,0,1
 Everton Galdino,437268,Copa do Brasil Sub-20,1,1,4,1,3,0
-Everton Galdino,437268,Campeonato Paulista ,1,0,5,1,2,2
+Everton Galdino,437268,Campeonato Paulista,1,0,5,1,2,2
 Everton Galdino,437268,Campeonato Brasileiro Sub-20,1,0,1,0,1,0
 Everton Galdino,437268,Goiano 2ª Divisão,1,1,4,3,1,0
 Felype Hebert,446903,Brasileiro Série D,1,0,4,1,0,3
@@ -3974,7 +3648,7 @@ Pedro Augusto,544684,Taça de Portugal,3,0,10,5,2,3
 Pedro Augusto,544684,Copa do Brasil Sub-20,1,2,3,2,1,0
 Pedro Augusto,544684,Campeonato Brasileiro de Aspirantes,1,0,1,1,0,0
 Pedro Augusto,544684,2ª/3ª Liga Japonesa (100 anos),1,0,10,4,4,2
-Pedro Augusto,544684,2ª Divisão Japão ,1,0,14,3,3,8
+Pedro Augusto,544684,2ª Divisão Japão,1,0,14,3,3,8
 Pedro Augusto,544684,,0,0,0,0,0,0
 Rony Fernandes,492264,Campeonato Paulista,1,0,1,0,0,1
 Rony Fernandes,492264,Copa do Nordeste,3,0,8,1,2,5
@@ -4366,7 +4040,7 @@ Danilo Gomes,589658,Copa São Paulo de Futebol Júnior,1,1,5,5,0,0
 Danilo Gomes,589658,Supercopa do Brasil Sub-20,1,1,2,1,0,1
 Danilo Gomes,589658,Campeonato Brasileiro de Aspirantes,2,1,4,3,1,0
 Danilo Gomes,589658,Copa do Brasil Sub-17,1,0,2,2,0,0
-Danilo Gomes,589658,2ª Divisão Japão ,1,0,3,2,0,1
+Danilo Gomes,589658,2ª Divisão Japão,1,0,3,2,0,1
 Diego Costa,591171,Campeonato Paulista,4,1,27,14,7,6
 Diego Costa,591171,Campeonato Brasileiro,6,0,90,38,29,23
 Diego Costa,591171,Russian Premier-Liga,3,1,56,39,11,6
@@ -5229,7 +4903,7 @@ Guilherme Cachoeira,682147,Sul-Americano Sub-17,1,0,1,1,0,0
 Guilherme Cachoeira,682147,Copa do Brasil,2,0,7,3,3,1
 Guilherme Cachoeira,682147,Brasileirão Série B,2,0,17,4,3,10
 Guilherme Cachoeira,682147,Copa Alagoas,1,0,1,0,0,1
-Guilherme Cachoeira,682147,Campeonato Paulista ,1,0,5,1,2,2
+Guilherme Cachoeira,682147,Campeonato Paulista,1,0,5,1,2,2
 Guilherme Matheus,713982,Campeonato Paranaense,1,0,2,0,1,1
 Guilherme Matheus,713982,Europa Conference League,1,0,1,0,0,1
 Guilherme Matheus,713982,Copa do Brasil Sub-17,1,0,3,2,0,1
@@ -6066,7 +5740,7 @@ Maik,764931,Brasileirão,2,0,14,6,3,5
 Maik,764931,Copa do Brasil,1,0,1,1,0,0
 Maik,764931,Liga Eslovaca,1,0,8,3,2,3
 Maik,764931,Taça da Eslováquia,1,0,1,1,0,0
-Maik,764931,Campeonato Paulista ,1,0,4,1,1,2
+Maik,764931,Campeonato Paulista,1,0,4,1,1,2
 Matheus Alves,764943,Copa do Brasil Sub-17,1,0,7,5,1,1
 Matheus Alves,764943,Campeonato Paulista,1,0,2,0,1,1
 Matheus Alves,764943,Paulista Sub-17,2,0,26,19,2,5
@@ -6101,7 +5775,7 @@ Paulinho,764935,Copa São Paulo de Futebol Júnior,3,1,19,15,2,2
 Paulinho,764935,Copa do Brasil Sub-20,2,2,11,9,2,0
 Paulinho,764935,Brasileiro Sub-17,1,0,8,2,0,6
 Paulinho,764935,Brasileirão,1,0,3,1,0,2
-Paulinho,764935,Campeonato Paulista ,1,0,1,1,0,0
+Paulinho,764935,Campeonato Paulista,1,0,1,1,0,0
 Paulinho,764935,Liga Next Gen (Sub-23),1,0,5,1,1,3
 Pedro Andrade,743823,Copa do Brasil Sub-17,2,1,4,3,1,0
 Pedro Andrade,743823,Campeonato Paulista Sub-20,4,0,68,43,18,7
@@ -6153,3 +5827,531 @@ Yuri Kevem,764928,Brasileiro Sub-17,1,0,9,2,0,7
 Yuri Kevem,764928,Campeonato Gaúcho Sub-20,1,0,3,2,0,1
 Yuri Kevem,764928,Copa Federação Gaúcha de Futebol,1,0,3,0,1,2
 Yuri Kevem,764928,Campeonato Gaúcho Divisão de Acesso,1,0,12,3,4,5
+Arnold Cotito,1815463,Campeonato Paulista Sub-20,2,0,3,2,0,1
+Arnold Cotito,1815463,Liga Peruana,1,0,1,1,0,0
+Arnold Cotito,1815463,Segunda Divisão Peruana,1,0,5,2,2,1
+Arnold Cotito,1815463,Taça da Liga Peruana,1,0,1,0,0,1
+Caio Lima,765001,Campeonato Paulista Sub-15,1,0,15,8,4,3
+Caio Lima,765001,Campeonato Paulista Sub-20,2,0,7,5,0,2
+Caio Lima,765001,Paulista Sub-17,1,0,2,1,1,0
+Felipe Oliveira,765057,Campeonato Paulista Sub-15,1,0,15,9,4,2
+Felipe Oliveira,765057,Paulista Sub-17,2,0,17,11,4,2
+Felipe Oliveira,765057,Campeonato Paulista Sub-20,3,0,32,22,6,4
+Felipe Oliveira,765057,Brasileiro Sub-20,2,0,28,11,8,9
+Felipe Oliveira,765057,Copa São Paulo de Futebol Júnior,3,1,16,13,1,2
+Felipe Oliveira,765057,Copa do Brasil Sub-20,3,2,10,9,0,1
+Felipe Oliveira,765057,Brasileiro Sub-17,2,0,9,3,3,3
+Guilherme Batista,765050,Mundial Sub-17,1,0,3,3,0,0
+Guilherme Batista,765050,Campeonato Paulista Sub-15,1,0,16,9,4,3
+Guilherme Batista,765050,Campeonato Paulista Sub-20,3,0,19,16,0,3
+Guilherme Batista,765050,Paulista Sub-17,2,0,19,11,4,4
+Guilherme Batista,765050,Brasileiro Sub-20,2,0,21,7,6,8
+Guilherme Batista,765050,Copa São Paulo de Futebol Júnior,1,0,2,0,1,1
+Guilherme Batista,765050,Brasileiro Sub-17,2,0,10,7,0,3
+Guilherme Batista,765050,Copa do Brasil Sub-20,2,1,2,1,0,1
+Guilherme Reis,973323,Campeonato Gaúcho Sub-20,1,0,5,2,1,2
+Guilherme Reis,973323,Campeonato Paulista Sub-20,4,0,35,18,12,5
+Guilherme Reis,973323,Paulista Sub-17,1,0,10,5,2,3
+Guilherme Reis,973323,Brasileiro Sub-20,3,0,29,11,10,8
+Guilherme Reis,973323,Copa do Brasil Sub-20,3,2,19,12,4,3
+Guilherme Reis,973323,Copa São Paulo de Futebol Júnior,3,1,21,15,3,3
+Guilherme Reis,973323,Brasileiro Sub-17,1,0,3,1,1,1
+Henrique Carmo,890220,Campeonato Brasileiro,2,0,4,1,1,2
+Henrique Carmo,890220,Campeonato Paulista,1,0,1,0,1,0
+Henrique Carmo,890220,Campeonato Paulista Sub-15,1,0,19,12,4,3
+Henrique Carmo,890220,Paulista Sub-17,2,0,21,14,5,2
+Henrique Carmo,890220,Campeonato Paulista Sub-20,2,0,4,1,1,2
+Henrique Carmo,890220,Brasileiro Sub-20,2,0,9,4,3,2
+Henrique Carmo,890220,Copa São Paulo de Futebol Júnior,1,0,5,3,1,1
+Henrique Carmo,890220,Brasileiro Sub-17,1,0,14,9,3,2
+Henrique Carmo,890220,Liga Russa,2,0,29,11,6,12
+Henrique Carmo,890220,Copa Libertadores,1,0,2,1,1,0
+Henrique Carmo,890220,Taça da Rússia,2,0,11,6,2,3
+Isac Silva,975401,Campeonato Paulista,1,0,1,0,0,1
+Isac Silva,975401,Campeonato Brasileiro Sub-20,4,0,40,9,16,15
+Isac Silva,975401,Copa do Brasil Sub-20,2,1,11,8,1,2
+Isac Silva,975401,Copinha,3,0,17,13,1,3
+Isac Silva,975401,Copa do Brasil Sub-17,1,0,7,4,2,1
+Isac Silva,975401,Paulista Sub-17,2,0,18,9,5,4
+Isac Silva,975401,Campeonato Paulista Sub-20,4,0,47,30,10,7
+Isac Silva,975401,Campeonato Pernambucano Sub-20,1,1,2,2,0,0
+Isac Silva,975401,Brasileiro Sub-17,2,0,12,5,1,6
+Isac Silva,975401,Sul-Americano Sub-17,1,1,1,1,0,0
+João Pedro,907054,Paulista Sub-17,2,0,44,26,11,7
+João Pedro,907054,Campeonato Paulista Sub-20,3,0,31,22,7,2
+João Pedro,907054,Brasileiro Sub-20,3,0,29,9,11,9
+João Pedro,907054,Copa do Brasil Sub-20,2,2,16,11,3,2
+João Pedro,907054,Copa São Paulo de Futebol Júnior,2,1,14,11,2,1
+João Pedro,907054,Brasileiro Sub-17,1,0,13,8,3,2
+Juan Potes,1522179,Campeonato Paulista Sub-20,2,0,31,18,10,3
+Juan Potes,1522179,Liga Colombiana Finalización,1,0,1,0,0,1
+Juan Potes,1522179,Campeonato Brasileiro Sub-20,2,0,24,7,11,6
+Juan Potes,1522179,Copa do Brasil Sub-20,2,1,12,8,2,2
+Juan Potes,1522179,Copinha,1,0,6,5,1,0
+Kaio Santos,1065657,Campeonato Carioca Sub-17,1,0,5,3,0,2
+Kaio Santos,1065657,Campeonato Carioca Sub-20,1,0,5,2,2,1
+Kaio Santos,1065657,Campeonato Paulista Sub-20,1,0,4,1,3,0
+Kaio Santos,1065657,Copa Rio Sub-20,2,2,7,7,0,0
+Kaio Santos,1065657,Copa Rio Sub-17,1,0,3,2,1,0
+Kaio Santos,1065657,Torneio Otávio Pinto Guimarães,2,1,5,4,1,0
+Kaio Santos,1065657,Campeonato Brasileiro Sub-20,3,0,11,2,7,2
+Kaio Santos,1065657,Copinha,2,0,10,8,1,1
+Kaio Santos,1065657,Copa do Brasil Sub-20,1,1,2,1,0,1
+Kauê Alves,1181322,Paulista Sub-17,1,0,19,13,4,2
+Kauê Alves,1181322,Campeonato Paulista Sub-20,2,0,19,13,3,3
+Kauê Alves,1181322,Brasileiro Sub-20,1,0,13,5,4,4
+Kauê Alves,1181322,Copa do Brasil Sub-20,1,1,7,5,2,0
+Kauê Alves,1181322,Copa São Paulo de Futebol Júnior,2,1,8,5,1,2
+Kauê Alves,1181322,Brasileiro Sub-17,1,0,13,8,3,2
+Kauê Alves,1181322,Segunda Liga Portuguesa,1,0,12,2,2,8
+Kauê Alves,1181322,Liga 3,2,0,38,16,10,12
+Kauê Alves,1181322,Taça de Portugal,1,0,4,3,1,0
+Lucas Ferreira,892613,Campeonato Paulista Sub-15,1,0,18,11,4,3
+Lucas Ferreira,892613,Campeonato Paulista,1,0,3,1,2,0
+Lucas Ferreira,892613,Campeonato Paulista Sub-20,2,0,25,17,3,5
+Lucas Ferreira,892613,Paulista Sub-17,1,0,18,10,5,3
+Lucas Ferreira,892613,Brasileiro Sub-20,2,0,18,6,3,9
+Lucas Ferreira,892613,Copa do Brasil Sub-20,1,1,7,6,1,0
+Lucas Ferreira,892613,Copa São Paulo de Futebol Júnior,2,1,14,11,1,2
+Lucas Ferreira,892613,Brasileiro Sub-17,1,0,13,9,2,2
+Lucas Ferreira,892613,Liga Ucraniana,2,1,22,18,3,1
+Lucas Ferreira,892613,Brasileirão,1,0,13,3,6,4
+Lucas Ferreira,892613,Copa do Brasil,1,0,2,2,0,0
+Lucas Ferreira,892613,Copa Libertadores,1,0,5,3,2,0
+Lucas Ferreira,892613,Liga Conferência,1,0,10,5,2,3
+Lucas Ferreira,892613,Liga Conferência (Qualificação),1,0,2,1,1,0
+Lucas Ferreira,892613,Taça da Ucrânia,1,0,2,1,0,1
+Lucas Ferreira,892613,Liga dos Campeões,1,0,3,1,1,1
+Lucas Loss,890217,Campeonato Paulista Sub-15,1,0,16,9,4,3
+Lucas Loss,890217,Campeonato Paulista Sub-20,3,0,29,23,4,2
+Lucas Loss,890217,Paulista Sub-17,2,0,43,30,8,5
+Lucas Loss,890217,Brasileiro Sub-20,2,0,26,6,9,11
+Lucas Loss,890217,Copa do Brasil Sub-20,1,1,6,4,2,0
+Lucas Loss,890217,Copa São Paulo de Futebol Júnior,2,1,13,10,2,1
+Lucas Loss,890217,Brasileiro Sub-17,2,0,19,9,3,7
+Lucas Loss,890217,Liga Dinamarquesa Sub-19,1,0,1,0,1,0
+Luciano,905964,Campeonato Paulista Sub-15,1,0,2,2,0,0
+Luciano,905964,Paulista Sub-17,2,0,23,16,4,3
+Luciano,905964,Campeonato Paulista Sub-20,2,0,13,9,3,1
+Luciano,905964,Brasileiro Sub-17,2,0,7,3,0,4
+Luciano,905964,Campeonato Brasileiro Sub-20,3,0,11,4,3,4
+Luciano,905964,Copinha,2,1,2,2,0,0
+Luciano,905964,Copa Sul Sub-20,1,0,4,1,0,3
+Lucyan,969568,Copa do Nordeste,1,1,1,0,0,1
+Lucyan,969568,Campeonato Carioca,1,2,2,0,2,0
+Lucyan,969568,Campeonato Brasileiro Sub-20,3,0,40,16,8,16
+Lucyan,969568,Copinha,2,0,14,10,2,2
+Lucyan,969568,Copa do Brasil Sub-20,3,1,14,10,1,3
+Lucyan,969568,Copa do Brasil Sub-17,1,0,3,1,0,2
+Lucyan,969568,Campeonato Paulista Sub-20,2,0,18,12,5,1
+Lucyan,969568,Campeonato Carioca Sub-20,1,0,7,4,2,1
+Lucyan,969568,Campeonato Carioca Sub-17,2,0,20,10,4,6
+Lucyan,969568,Campeonato Baiano Sub-20,1,1,5,5,0,0
+Lucyan,969568,Copa Rio Sub-17,1,1,13,9,2,2
+Lucyan,969568,Recopa Carioca Sub-17,1,0,1,0,0,1
+Lucyan,969568,Brasileiro Sub-17,2,0,19,7,5,7
+Lucyan,969568,Copa Libertadores Sub-20,1,1,5,5,0,0
+Luis Osorio,974342,Campeonato Paulista Sub-20,4,0,33,24,7,2
+Luis Osorio,974342,Paulista Sub-17,2,0,26,13,8,5
+Luis Osorio,974342,Brasileiro Sub-20,3,0,24,6,6,12
+Luis Osorio,974342,Copa São Paulo de Futebol Júnior,3,1,15,12,1,2
+Luis Osorio,974342,Copa do Brasil Sub-20,2,2,11,7,2,2
+Luis Osorio,974342,Brasileiro Sub-17,1,0,11,7,3,1
+Luis Osorio,974342,Brasileirão,1,0,12,2,5,5
+Luis Osorio,974342,Copa do Brasil,1,0,1,0,0,1
+Luis Osorio,974342,Copa Sul-Americana,1,0,2,1,1,0
+Marques Rickelme,1005763,Campeonato Paulista Sub-20,2,0,17,10,5,2
+Marques Rickelme,1005763,Paulista Sub-17,2,0,21,14,5,2
+Marques Rickelme,1005763,Copa do Brasil Sub-20,3,2,11,6,3,2
+Marques Rickelme,1005763,Brasileiro Sub-17,2,0,16,9,2,5
+Marques Rickelme,1005763,Campeonato Brasileiro Sub-20,1,0,5,1,2,2
+Matheus Ferreira,966417,Campeonato Brasileiro Sub-20,2,0,33,12,10,11
+Matheus Ferreira,966417,Copa do Brasil Sub-20,4,1,15,10,3,2
+Matheus Ferreira,966417,Copinha,3,0,14,10,2,2
+Matheus Ferreira,966417,Mundial Sub-17,1,0,3,3,0,0
+Matheus Ferreira,966417,Copa do Brasil Sub-17,2,0,14,10,1,3
+Matheus Ferreira,966417,Campeonato Carioca Sub-17,2,1,16,12,2,2
+Matheus Ferreira,966417,Campeonato Carioca Sub-20,3,2,20,11,8,1
+Matheus Ferreira,966417,Campeonato Paulista Sub-20,2,0,27,16,8,3
+Matheus Ferreira,966417,Copa Rio Sub-17,2,1,11,7,3,1
+Matheus Ferreira,966417,Torneio Otávio Pinto Guimarães,1,0,1,1,0,0
+Matheus Ferreira,966417,Brasileiro Sub-17,1,0,8,3,3,2
+Matheus Ferreira,966417,Campeonato Brasileiro de Aspirantes,1,0,3,0,2,1
+Matheus Ferreira,966417,Sul-Americano Sub-17,1,1,7,5,2,0
+Nicolas Borges,944170,Campeonato Paulista Sub-20,1,0,3,3,0,0
+Nicolas Borges,944170,Paulista Sub-17,1,0,22,14,4,4
+Nicolas Borges,944170,Campeonato Gaúcho Sub-20,2,0,9,7,1,1
+Nicolas Borges,944170,Campeonato Gaúcho Juvenil A,1,1,14,10,4,0
+Nicolas Borges,944170,Copa Federação Gaúcha de Futebol,1,0,4,3,0,1
+Nicolas Borges,944170,Copa do Brasil Sub-20,1,0,1,0,1,0
+Nicolas Borges,944170,Copa São Paulo de Futebol Júnior,1,0,1,1,0,0
+Nicolas Borges,944170,Brasileiro Sub-17,1,0,10,7,2,1
+Nicolas Borges,944170,Campeonato Brasileiro de Aspirantes,1,0,1,0,0,1
+Nicolas Borges,944170,Campeonato Brasileiro Sub-20,1,0,1,0,1,0
+Ryan Felipe,974297,Paulista Sub-17,2,0,44,30,7,7
+Ryan Felipe,974297,Campeonato Paulista Sub-20,1,0,9,8,1,0
+Ryan Felipe,974297,Campeonato Mineiro Júnior,3,1,15,10,3,2
+Ryan Felipe,974297,Brasileiro Sub-20,2,0,15,2,8,5
+Ryan Felipe,974297,Brasileiro Sub-17,1,0,1,0,1,0
+Ryan Felipe,974297,Campeonato Brasileiro de Aspirantes,1,0,7,1,3,3
+Ryan Felipe,974297,Copa do Brasil Sub-20,1,0,1,1,0,0
+Ryan Felipe,974297,Liga Next Gen (Sub-23),1,0,10,4,2,4
+Ryan Felipe,974297,Copinha,1,0,4,2,0,2
+Ryan Francisco,986884,Paulista Sub-17,2,0,25,17,6,2
+Ryan Francisco,986884,Campeonato Paulista,1,0,4,1,2,1
+Ryan Francisco,986884,Campeonato Brasileiro,3,0,14,1,6,7
+Ryan Francisco,986884,Campeonato Paulista Sub-15,1,0,16,10,4,2
+Ryan Francisco,986884,Copa do Brasil Sub-20,1,1,8,6,2,0
+Ryan Francisco,986884,Campeonato Paulista Sub-20,3,0,27,16,4,7
+Ryan Francisco,986884,Brasileiro Sub-20,3,0,32,10,9,13
+Ryan Francisco,986884,Copa São Paulo de Futebol Júnior,2,1,14,10,2,2
+Ryan Francisco,986884,Brasileiro Sub-17,1,0,14,9,3,2
+Ryan Francisco,986884,Copa do Brasil,1,0,2,2,0,0
+Ryan Francisco,986884,Copa Libertadores,1,0,1,1,0,0
+Ryan Francisco,986884,Copa Sul-Americana,1,0,1,0,1,0
+Samuel,1031991,Campeonato Paranaense Sub-17,2,0,17,4,5,8
+Samuel,1031991,Campeonato Paulista Sub-20,1,0,5,2,2,1
+Samuel,1031991,Paranaense 2ª Divisão,2,0,13,5,4,4
+Samuel,1031991,Copa São Paulo de Futebol Júnior,2,1,9,7,1,1
+Samuel,1031991,Copa do Brasil Sub-20,3,1,12,8,3,1
+Samuel,1031991,Campeonato Brasileiro Sub-20,2,1,30,20,4,6
+Samuel,1031991,Copa Rio Sub-20,2,1,10,7,3,0
+Samuel,1031991,Campeonato Carioca Sub-20,2,1,26,16,8,2
+Samuel,1031991,Copa Sul-Americana,1,0,1,0,0,1
+William Gomes,890221,Campeonato Paulista,2,0,2,1,1,0
+William Gomes,890221,Campeonato Brasileiro,2,0,14,3,1,10
+William Gomes,890221,Copa do Brasil,1,0,1,1,0,0
+William Gomes,890221,Copa Libertadores,1,0,3,1,2,0
+William Gomes,890221,Campeonato Paulista Sub-15,1,0,16,9,4,3
+William Gomes,890221,Campeonato Paulista Sub-20,1,0,4,1,0,3
+William Gomes,890221,Paulista Sub-17,2,0,41,28,9,4
+William Gomes,890221,Brasileiro Sub-20,2,0,7,1,3,3
+William Gomes,890221,Copa São Paulo de Futebol Júnior,1,0,2,1,0,1
+William Gomes,890221,Jogos Amistosos Clubes,1,0,7,3,3,1
+William Gomes,890221,Torneio de Montaigu,1,1,2,2,0,0
+William Gomes,890221,Brasileiro Sub-17,2,0,23,11,3,9
+William Gomes,890221,Campeonato Português,3,1,46,35,6,5
+William Gomes,890221,Taça de Portugal,1,0,6,4,1,1
+William Gomes,890221,Taça da Liga,1,0,1,0,0,1
+William Gomes,890221,Segunda Liga Portuguesa,1,0,1,0,0,1
+William Gomes,890221,Liga Europa,2,0,12,6,3,3
+William Gomes,890221,Mundial de Clubes,1,0,2,0,1,1
+William Gomes,890221,Liga dos Campeões,1,0,2,1,0,1
+William Gomes,890221,Supertaça Cândido de Oliveira,1,1,1,1,0,0
+Djhordney,1183767,Paulista Sub-17,2,0,27,17,6,4
+Djhordney,1183767,Campeonato Paulista Sub-20,3,0,23,15,7,1
+Djhordney,1183767,Brasileiro Sub-17,1,0,12,9,2,1
+Djhordney,1183767,Campeonato Brasileiro Sub-20,2,0,24,9,6,9
+Djhordney,1183767,Copa do Brasil Sub-20,1,1,7,5,1,1
+Djhordney,1183767,Amistosos seleções de base,1,0,10,10,0,0
+Djhordney,1183767,Brasileirão,1,0,14,5,5,4
+Djhordney,1183767,Copa Sul-Americana,1,0,3,0,3,0
+Djhordney,1183767,Copinha,1,0,7,6,0,1
+Enzo Juan,970320,Copa do Brasil Sub-17,1,0,5,1,3,1
+Enzo Juan,970320,Campeonato Paulista Sub-15,1,0,24,19,3,2
+Enzo Juan,970320,Campeonato Paulista Sub-20,1,0,13,9,2,2
+Enzo Juan,970320,Paulista Sub-17,1,0,9,8,0,1
+Enzo Juan,970320,Campeonato Brasileiro Sub-20,1,0,7,3,3,1
+Enzo Juan,970320,Segunda División RFEF,1,0,2,1,1,0
+Felipe Carneiro,770014,Copa do Brasil Sub-17,1,0,7,2,3,2
+Felipe Carneiro,770014,Paulista Sub-17,2,0,28,24,1,3
+Felipe Carneiro,770014,Campeonato Paulista Sub-15,1,0,25,20,3,2
+Felipe Carneiro,770014,Campeonato Paulista Sub-20,1,0,7,4,2,1
+Felipe Carneiro,770014,Brasileiro Sub-17,1,0,5,1,1,3
+Felipe Carneiro,770014,Campeonato Brasileiro Sub-20,1,0,1,1,0,0
+Felipe Carneiro,770014,Brasileiro Sub-20 Série B,1,0,3,1,1,1
+Gustavo Miranda,981373,Copa do Brasil Sub-17,1,0,8,3,3,2
+Gustavo Miranda,981373,Campeonato Paulista Sub-15,1,0,17,12,3,2
+Gustavo Miranda,981373,Paulista Sub-17,1,0,23,18,1,4
+Gustavo Miranda,981373,Copa São Paulo de Futebol Júnior,2,1,4,4,0,0
+Gustavo Miranda,981373,Brasileiro Sub-17,1,0,8,2,2,4
+Gustavo Miranda,981373,Campeonato Paulista Sub-20,2,0,17,12,3,2
+Gustavo Miranda,981373,Campeonato Brasileiro Sub-20,2,0,6,1,3,2
+Gustavo Miranda,981373,Copa do Brasil Sub-20,1,0,4,3,0,1
+Henrique Bell,970312,Copa do Brasil Sub-17,1,0,1,1,0,0
+Henrique Bell,970312,Paulista Sub-17,1,0,16,15,1,0
+Henrique Bell,970312,Campeonato Paulista Sub-15,1,0,17,13,3,1
+Henrique Bell,970312,Campeonato Paulista Sub-20,1,0,3,2,1,0
+Henrique Bell,970312,Brasileiro Sub-17,1,0,1,1,0,0
+Henrique Bell,970312,Campeonato Brasileiro Sub-20,1,0,1,1,0,0
+Henrique Bell,970312,Taça da Áustria,1,0,1,1,0,0
+Hugo Martins,981371,Copa do Brasil Sub-17,1,0,8,3,3,2
+Hugo Martins,981371,Campeonato Paulista Sub-15,1,0,19,15,3,1
+Hugo Martins,981371,Paulista Sub-17,2,0,23,17,1,5
+Hugo Martins,981371,Copa São Paulo de Futebol Júnior,2,1,7,6,1,0
+Hugo Martins,981371,Brasileiro Sub-17,1,0,9,3,2,4
+Hugo Martins,981371,Campeonato Paulista Sub-20,2,0,18,10,5,3
+Hugo Martins,981371,Campeonato Brasileiro Sub-20,2,0,16,5,5,6
+Hugo Martins,981371,Copa do Brasil Sub-20,1,1,1,1,0,0
+Igor Felisberto,772880,Copa do Brasil Sub-17,1,0,2,0,1,1
+Igor Felisberto,772880,Campeonato Paulista Sub-15,1,0,23,18,3,2
+Igor Felisberto,772880,Paulista Sub-17,2,0,20,14,5,1
+Igor Felisberto,772880,Campeonato Paulista Sub-20,4,0,43,27,10,6
+Igor Felisberto,772880,Brasileiro Sub-20,3,0,42,15,11,16
+Igor Felisberto,772880,Copa do Brasil Sub-20,3,2,16,11,2,3
+Igor Felisberto,772880,Copa São Paulo de Futebol Júnior,3,1,14,10,2,2
+Igor Felisberto,772880,Brasileiro Sub-17,2,0,14,10,2,2
+Igor Felisberto,772880,Amistosos Seleções,1,0,2,2,0,0
+Igor Felisberto,772880,Amistosos seleções de base,1,0,7,6,0,1
+Igor Felisberto,772880,Brasileirão,1,0,1,0,1,0
+Igor Felisberto,772880,Copa Sul-Americana,1,0,1,0,1,0
+Igão,768899,Campeonato Brasileiro,1,0,1,0,0,1
+Igão,768899,Copa do Brasil Sub-17,1,0,8,3,3,2
+Igão,768899,Campeonato Paulista Sub-15,2,0,40,29,6,5
+Igão,768899,Paulista Sub-17,3,0,28,18,3,7
+Igão,768899,Copa do Brasil Sub-20,3,2,10,7,2,1
+Igão,768899,Copa São Paulo de Futebol Júnior,2,0,5,4,1,0
+Igão,768899,Brasileiro Sub-17,1,0,4,1,2,1
+Igão,768899,Campeonato Brasileiro Sub-20,2,0,23,9,8,6
+Igão,768899,Campeonato Paulista Sub-20,2,0,30,18,8,4
+João Nazari,890216,Copa do Brasil Sub-17,1,0,8,3,3,2
+João Nazari,890216,Campeonato Paulista Sub-15,2,0,23,18,3,2
+João Nazari,890216,Paulista Sub-17,1,0,19,13,2,4
+João Nazari,890216,Copa São Paulo de Futebol Júnior,2,1,2,2,0,0
+João Nazari,890216,Brasileiro Sub-17,1,0,9,3,2,4
+João Nazari,890216,Campeonato Paulista Sub-20,2,0,17,11,3,3
+João Nazari,890216,Campeonato Brasileiro Sub-20,2,0,9,3,4,2
+João Nazari,890216,Copa do Brasil Sub-20,1,2,7,5,1,1
+Lucca Marques,768903,Copa do Brasil Sub-17,1,0,8,3,3,2
+Lucca Marques,768903,Campeonato Paulista Sub-20,3,0,17,7,7,3
+Lucca Marques,768903,Campeonato Paulista Sub-15,1,0,24,18,4,2
+Lucca Marques,768903,Paulista Sub-17,2,0,35,26,3,6
+Lucca Marques,768903,Brasileiro Sub-20,3,0,13,4,3,6
+Lucca Marques,768903,Copa São Paulo de Futebol Júnior,1,1,8,7,1,0
+Lucca Marques,768903,Copa do Brasil Sub-20,3,2,10,7,3,0
+Lucca Marques,768903,Brasileiro Sub-17,2,0,15,9,4,2
+Lucca Marques,768903,Brasileirão,2,0,16,5,2,9
+Lucca Marques,768903,Copa Libertadores,1,0,2,0,1,1
+Lucca Marques,768903,Amistosos seleções de base,1,0,2,2,0,0
+Lucca Marques,768903,Campeonato Paulista,1,0,6,3,0,3
+Lucca Marques,768903,Copa Sul-Americana,1,0,5,2,3,0
+Lucca Marques,768903,Copa do Brasil,1,0,1,1,0,0
+Matheus Menezes,1217479,Campeonato Gaúcho Sub-20,1,1,9,7,0,2
+Matheus Menezes,1217479,Campeonato Paulista Sub-20,2,0,26,19,4,3
+Matheus Menezes,1217479,Campeonato Catarinense Juvenil,1,0,14,4,6,4
+Matheus Menezes,1217479,Campeonato Brasileiro Sub-20,2,0,19,6,7,6
+Matheus Menezes,1217479,Copa do Brasil Sub-20,2,1,12,8,1,3
+Matheus Menezes,1217479,Copinha,1,0,7,5,1,1
+Nicolas Bosshardt,768895,Campeonato Brasileiro Sub-20,2,0,19,7,7,5
+Nicolas Bosshardt,768895,Brasileirão,2,0,2,1,0,1
+Nicolas Bosshardt,768895,Copa do Brasil Sub-20,1,1,6,5,1,0
+Nicolas Bosshardt,768895,Copa do Brasil Sub-17,1,0,7,2,3,2
+Nicolas Bosshardt,768895,Campeonato Paulista Sub-15,1,0,26,20,4,2
+Nicolas Bosshardt,768895,Campeonato Paulista Sub-20,2,0,20,14,6,0
+Nicolas Bosshardt,768895,Paulista Sub-17,2,0,29,22,2,5
+Nicolas Bosshardt,768895,Brasileiro Sub-17,1,0,8,3,2,3
+Nicolas Bosshardt,768895,Campeonato Paulista,1,0,4,1,1,2
+Nicolas Bosshardt,768895,Copa Sul-Americana,1,0,1,0,1,0
+Nicolas Bosshardt,768895,Copinha,1,0,2,1,0,1
+Pedro Bezerra,768910,Copa do Brasil Sub-17,1,0,7,3,3,1
+Pedro Bezerra,768910,Campeonato Paulista Sub-15,1,0,8,6,1,1
+Pedro Bezerra,768910,Paulista Sub-17,1,0,24,18,2,4
+Pedro Bezerra,768910,Copa do Brasil Sub-20,3,2,9,5,2,2
+Pedro Bezerra,768910,Copa São Paulo de Futebol Júnior,2,1,11,10,1,0
+Pedro Bezerra,768910,Brasileiro Sub-17,1,0,8,3,2,3
+Pedro Bezerra,768910,Campeonato Brasileiro Sub-20,2,0,14,6,4,4
+Pedro Bezerra,768910,Campeonato Paulista Sub-20,2,0,29,17,9,3
+Pedro Bezerra,768910,Brasileirão,1,0,1,0,1,0
+Pedro Ferreira,768915,Copa do Brasil Sub-17,1,0,8,3,3,2
+Pedro Ferreira,768915,Campeonato Paulista Sub-15,1,0,23,17,4,2
+Pedro Ferreira,768915,Paulista Sub-17,2,0,36,27,3,6
+Pedro Ferreira,768915,Copa do Brasil Sub-20,2,2,7,4,2,1
+Pedro Ferreira,768915,Copa São Paulo de Futebol Júnior,2,1,12,10,1,1
+Pedro Ferreira,768915,Brasileiro Sub-17,2,0,12,5,3,4
+Pedro Ferreira,768915,Campeonato Brasileiro Sub-20,2,0,24,6,8,1
+Pedro Ferreira,768915,Campeonato Paulista Sub-20,2,0,24,14,7,3
+Pedro Ferreira,768915,Brasileirão,2,0,11,4,4,3
+Pedro Ferreira,768915,Copa do Brasil,1,0,1,1,0,0
+Pedro Ferreira,768915,Copa Sul-Americana,1,0,2,2,0,0
+Pedro Ferreira,768915,Campeonato Paulista,1,0,3,2,0,1
+Pedro Ferreira,768915,Amistosos seleções de base,1,0,6,6,0,0
+Samuel Lucas,1181595,Paulista Sub-17,2,0,24,14,5,5
+Samuel Lucas,1181595,Campeonato Paulista Sub-20,1,0,1,1,0,0
+Samuel Lucas,1181595,Brasileiro Sub-17,1,0,4,1,0,3
+Samuel Lucas,1181595,Brasileirão Série B,1,0,1,0,1,0
+Samuel Lucas,1181595,Brasileiro Sub-20 Série B,1,0,3,1,1,1
+Samuel Lucas,1181595,Campeonato Goiano Sub-20,1,0,3,2,1,0
+Samuel Lucas,1181595,Copa Goiás Sub-20,1,0,5,3,0,2
+Samuel Lucas,1181595,Copa Centro-Oeste,1,0,4,1,2,1
+Samuel Monteiro,905965,Copa do Brasil Sub-17,1,0,7,3,2,2
+Samuel Monteiro,905965,Campeonato Paulista Sub-20,2,0,20,13,4,3
+Samuel Monteiro,905965,Campeonato Paulista Sub-15,2,0,31,22,6,3
+Samuel Monteiro,905965,Paulista Sub-17,2,0,30,24,2,4
+Samuel Monteiro,905965,Brasileiro Sub-17,2,0,7,2,1,4
+Samuel Monteiro,905965,Campeonato Brasileiro Sub-20,2,0,7,4,2,1
+Samuel Monteiro,905965,Copa do Brasil Sub-20,2,1,9,7,1,1
+Samuel Monteiro,905965,Copinha,1,0,4,3,1,0
+Tetê,768911,Copa do Brasil Sub-17,1,0,7,3,2,2
+Tetê,768911,Paulista Sub-17,2,0,24,17,2,5
+Tetê,768911,Copa São Paulo de Futebol Júnior,2,1,15,13,1,1
+Tetê,768911,Brasileiro Sub-17,2,0,10,4,2,4
+Tetê,768911,Campeonato Paulista Sub-20,2,0,20,14,3,3
+Tetê,768911,Campeonato Brasileiro Sub-20,2,0,23,7,8,8
+Tetê,768911,Copa do Brasil Sub-20,2,1,10,6,1,3
+Tetê,768911,Brasileirão,1,0,6,0,2,4
+Tetê,768911,Copa Sul-Americana,1,0,3,3,0,0
+Tetê,768911,Amistosos seleções de base,1,0,3,2,0,1
+Angelo,772923,Mundial Sub-17,1,0,8,3,5,0
+Angelo,772923,Copa do Brasil Sub-17,2,0,11,4,4,3
+Angelo,772923,Campeonato Paulista Sub-15,2,0,26,14,5,7
+Angelo,772923,Campeonato Paulista Sub-20,2,0,10,9,0,1
+Angelo,772923,Paulista Sub-17,2,0,18,15,1,2
+Angelo,772923,Brasileiro Sub-17,2,0,14,7,3,4
+Angelo,772923,Sul-Americano Sub-17,1,1,6,4,2,0
+Angelo,772923,Amistosos Seleções,1,0,2,2,0,0
+Angelo,772923,Amistosos seleções de base,1,0,2,2,0,0
+Angelo,772923,Campeonato Brasileiro Sub-20,1,0,16,5,7,4
+Angelo,772923,Copa do Brasil Sub-20,1,0,1,1,0,0
+Renan,772925,Copa do Brasil Sub-17,1,0,7,4,2,1
+Renan,772925,Paulista Sub-17,1,0,14,9,3,2
+Renan,772925,Campeonato Paulista Sub-15,1,0,21,10,6,5
+Renan,772925,Campeonato Paulista Sub-20,2,0,17,10,4,3
+Renan,772925,Brasileiro Sub-17,1,0,19,8,5,6
+Renan,772925,Campeonato Brasileiro Sub-20,1,0,4,2,1,1
+Renan,772925,Copa do Brasil Sub-20,1,0,7,5,1,1
+Renan,772925,Copinha,1,0,4,3,1,0
+Luiz Fernando,1189417,Paulista Sub-17,1,0,17,10,4,3
+Luiz Fernando,1189417,Campeonato Paulista Sub-20,4,0,56,31,13,12
+Luiz Fernando,1189417,Campeonato Brasileiro Sub-20,1,0,7,1,3,3
+Luiz Fernando,1189417,Copinha,3,0,14,7,6,1
+Luiz Fernando,1189417,Copa do Brasil Sub-20,1,0,6,5,1,0
+Davi Pena,1140361,Paulista Sub-17,2,0,19,13,3,3
+Davi Pena,1140361,Campeonato Paulista Sub-20,1,0,13,8,4,1
+Davi Pena,1140361,Campeonato Paulista Sub-15,2,0,25,16,6,3
+Davi Pena,1140361,Campeonato Brasileiro Sub-20,1,0,13,4,5,4
+Davi Pena,1140361,Brasileiro Sub-17,2,0,19,10,6,3
+Davi Pena,1140361,Copa do Brasil Sub-17,1,0,1,0,0,1
+Davi Pena,1140361,Copa do Brasil Sub-20,1,0,6,4,1,1
+Alisson Santana,1287312,Paulista Sub-17,1,0,14,9,3,2
+Alisson Santana,1287312,Campeonato Paulista Sub-20,1,0,10,7,1,2
+Alisson Santana,1287312,Campeonato Baiano Sub-20,1,0,13,10,2,1
+Alisson Santana,1287312,Campeonato Brasileiro Sub-20,1,0,8,3,3,2
+Alisson Santana,1287312,Brasileiro Sub-17,1,0,18,7,5,6
+Alisson Santana,1287312,Copinha,1,0,3,0,0,3
+Alisson Santana,1287312,Copa do Brasil Sub-17,1,0,7,4,2,1
+Alisson Santana,1287312,Copa do Brasil Sub-20,1,0,6,4,1,1
+Kevem Vitor,1045939,Copa Pernambuco Sub-20,1,0,7,3,2,2
+Kevem Vitor,1045939,Campeonato Pernambucano Sub-17,2,1,15,12,1,2
+Kevem Vitor,1045939,Campeonato Paulista Sub-20,1,0,13,10,2,1
+Kevem Vitor,1045939,Campeonato Pernambucano Sub-20,1,0,3,2,0,1
+Kevem Vitor,1045939,Copa Pernambuco Sub-17,1,0,3,0,2,1
+Kevem Vitor,1045939,Campeonato Brasileiro Sub-20,1,0,9,2,4,3
+Kevem Vitor,1045939,Copa do Brasil Sub-20,1,0,4,3,1,0
+Kevem Vitor,1045939,Copinha,0,0,0,0,0,0
+João Costa,2536005,Paulista Sub-17,1,0,15,8,3,4
+João Costa,2536005,Campeonato Paulista Sub-20,2,0,13,8,2,3
+João Costa,2536005,Brasileiro Sub-17,1,0,6,2,2,2
+João Costa,2536005,Copa do Brasil Sub-20,1,0,6,4,1,1
+Marvin Ávila,1814546,Taça Centro-Americana CONCACAF,2,0,4,1,2,1
+Marvin Ávila,1814546,Campeonato Paulista Sub-20,1,0,8,4,2,2
+Marvin Ávila,1814546,Liga Nacional Guatemala Clausura,2,1,8,1,4,3
+Marvin Ávila,1814546,Liga Guatemala Apertura,2,1,24,11,5,8
+Marvin Ávila,1814546,Copa do Brasil Sub-20,1,0,8,6,1,1
+Marvin Ávila,1814546,CONCACAF U20,2,0,8,2,0,6
+Marvin Ávila,1814546,Amistosos Seleções,1,0,1,0,0,1
+Robert William,1139802,Campeonato Brasileiro Sub-20,1,0,3,2,1,0
+Robert William,1139802,Copa do Brasil Sub-17,1,0,1,1,0,0
+Robert William,1139802,Copa do Brasil Sub-20,1,0,5,3,1,1
+Robert William,1139802,Paulista Sub-17,2,0,14,9,2,3
+Robert William,1139802,Campeonato Paulista Sub-20,1,0,10,6,1,3
+Robert William,1139802,Campeonato Paulista Sub-15,1,0,14,10,3,1
+Robert William,1139802,Brasileiro Sub-17,2,0,14,6,5,3
+Robert William,1139802,Sul-Americano Sub-17,1,0,3,3,0,0
+Robert William,1139802,Amistosos seleções de base,1,0,2,2,0,0
+Robert William,1139802,Amistosos Seleções,2,0,2,2,0,0
+Nicolas Kauan,1351493,Paulista Sub-17,2,0,22,16,2,4
+Nicolas Kauan,1351493,Campeonato Paulista Sub-20,1,0,5,3,1,1
+Nicolas Kauan,1351493,Campeonato Brasileiro Sub-20,1,0,13,5,5,3
+Nicolas Kauan,1351493,Brasileiro Sub-17,1,0,14,6,4,4
+Nicolas Kauan,1351493,Copa do Brasil Sub-17,1,0,7,4,2,1
+Nicolas Kauan,1351493,Copa do Brasil Sub-20,0,0,0,0,0,0
+Léo Amaro,1058650,Paulista Sub-17,1,0,11,9,1,1
+Léo Amaro,1058650,Campeonato Paulista Sub-20,1,0,8,5,3,0
+Léo Amaro,1058650,Campeonato Brasileiro Sub-20,1,0,9,2,4,3
+Léo Amaro,1058650,Brasileiro Sub-17,1,0,13,5,4,4
+Léo Amaro,1058650,Copa do Brasil Sub-17,1,0,7,4,2,1
+Léo Amaro,1058650,Copa do Brasil Sub-20,1,0,3,3,0,0
+Calci,1283608,Paulista Sub-17,2,0,19,15,2,2
+Calci,1283608,Campeonato Paulista Sub-20,1,0,6,5,1,0
+Calci,1283608,Campeonato Paulista Sub-15,1,0,19,10,4,5
+Calci,1283608,Campeonato Brasileiro Sub-20,1,0,1,0,0,1
+Calci,1283608,Brasileiro Sub-17,2,0,16,6,4,6
+Calci,1283608,Copa do Brasil Sub-20,1,1,3,3,0,0
+Calci,1283608,Copinha,1,0,2,2,0,0
+Calci,1283608,Copa do Brasil Sub-17,1,0,6,4,2,0
+Kaio Santos,1065657,Campeonato Brasileiro Sub-20,3,0,11,2,7,2
+Kaio Santos,1065657,Copa do Brasil Sub-20,1,1,2,1,0,1
+Kaio Santos,1065657,Copinha,2,0,10,8,1,1
+Kaio Santos,1065657,Copa Rio Sub-20,2,2,7,7,0,0
+Kaio Santos,1065657,Campeonato Carioca Sub-20,1,0,5,2,2,1
+Kaio Santos,1065657,Campeonato Carioca Sub-17,1,0,5,3,0,2
+Kaio Santos,1065657,Campeonato Paulista Sub-20,1,0,4,1,3,0
+Kaio Santos,1065657,Recopa Carioca Sub-20,0,1,0,0,0,0
+Kaio Santos,1065657,Copa Rio Sub-17,1,0,3,2,1,0
+Kaio Santos,1065657,Torneio Otávio Pinto Guimarães,2,1,5,4,1,0
+Guilherme Lino,1330829,Paulista Sub-17,2,0,19,12,3,4
+Guilherme Lino,1330829,Campeonato Paulista Sub-20,1,0,6,3,2,1
+Guilherme Lino,1330829,Campeonato Brasileiro Sub-20,1,0,3,2,1,0
+Guilherme Lino,1330829,Brasileiro Sub-17,2,0,19,7,4,8
+Guilherme Lino,1330829,Copa do Brasil Sub-17,1,0,6,4,2,0
+Kauã Daniel,1140030,Paulista Sub-17,2,0,27,19,5,3
+Kauã Daniel,1140030,Campeonato Paulista Sub-20,1,0,4,1,2,1
+Kauã Daniel,1140030,Campeonato Paulista Sub-15,2,0,24,16,6,2
+Kauã Daniel,1140030,Brasileiro Sub-17,2,0,18,8,9,1
+Kauã Daniel,1140030,Copa do Brasil Sub-17,1,0,1,0,1,0
+Thiago Moura,2523035,Paulista Sub-17,1,0,12,9,2,1
+Thiago Moura,2523035,Campeonato Paulista Sub-20,1,0,3,2,1,0
+Thiago Moura,2523035,Brasileiro Sub-17,1,0,16,6,4,6
+Thiago Moura,2523035,Campeonato Brasileiro Sub-20,0,0,0,0,0,0
+Thiago Moura,2523035,Copa do Brasil Sub-17,1,0,7,4,2,1
+Thiago Moura,2523035,Copa do Brasil Sub-20,1,0,1,1,0,0
+Geovanne,1047623,Brasileirão,1,0,1,0,0,1
+Geovanne,1047623,Campeonato Brasileiro Sub-20,1,0,1,1,0,0
+Geovanne,1047623,Copa do Brasil Sub-17,2,0,12,6,4,2
+Geovanne,1047623,Copa do Brasil Sub-20,1,0,4,3,1,0
+Geovanne,1047623,Paulista Sub-17,2,0,17,13,2,2
+Geovanne,1047623,Campeonato Paulista Sub-20,1,0,2,2,0,0
+Geovanne,1047623,Campeonato Paulista Sub-15,1,0,22,11,6,5
+Geovanne,1047623,Brasileiro Sub-17,2,0,23,11,4,8
+Geovanne,1047623,Amistosos Seleções,1,0,2,2,0,0
+Guilherme Dias,1042238,Copa do Brasil Sub-20,1,0,1,1,0,0
+Guilherme Dias,1042238,Sergipano Sub-20,1,0,2,0,1,1
+Guilherme Dias,1042238,Campeonato Baiano Sub-17,1,0,3,2,0,1
+Guilherme Dias,1042238,Campeonato Baiano Sub-20,2,0,20,12,3,5
+João Soato,1047658,Paulista Sub-17,2,0,25,17,5,3
+João Soato,1047658,Campeonato Paulista Sub-20,1,0,1,0,1,0
+João Soato,1047658,Campeonato Paulista Sub-15,1,0,15,9,3,3
+João Soato,1047658,Brasileiro Sub-17,2,0,25,11,10,4
+João Soato,1047658,Amistosos Seleções,1,0,1,0,1,0
+Demecse,3598418,Campeonato Paulista Sub-20,1,0,1,1,0,0
+Demecse,3598418,Copa do Brasil Sub-20,1,0,2,2,0,0
+Carlos Andrey,2523038,AF Porto Juniores A 1ª Divisão,1,0,3,0,1,2
+Carlos Andrey,2523038,Paulista Sub-17,1,0,15,12,1,2
+Carlos Andrey,2523038,Campeonato Paulista Sub-20,1,0,1,1,0,0
+Carlos Andrey,2523038,AF Porto Divisão de Elite,1,0,5,2,0,3
+Carlos Andrey,2523038,Brasileiro Sub-17,1,0,7,2,3,2
+Carlos Andrey,2523038,Campeonato Brasileiro Sub-20,0,0,0,0,0,0
+Carlos Andrey,2523038,Copa do Brasil Sub-17,1,0,1,0,0,1
+Pedro Henrique,1025861,Paulista Sub-17,1,0,5,3,1,1
+Pedro Henrique,1025861,Campeonato Paulista Sub-20,1,0,1,1,0,0
+Gustavo Zabarelli,772951,Paulista Sub-17,2,0,17,11,4,2
+Gustavo Zabarelli,772951,Campeonato Paulista Sub-20,1,0,1,1,0,0
+Gustavo Zabarelli,772951,Campeonato Paulista Sub-15,1,0,18,12,4,2
+Gustavo Zabarelli,772951,Brasileiro Sub-17,2,0,28,10,12,6
+Gustavo Zabarelli,772951,Copa do Brasil Sub-20,0,1,0,0,0,0
+Gustavo Zabarelli,772951,Copa do Brasil Sub-17,1,0,1,0,0,1
+Fred,1495476,Campeonato Paulista Sub-20,1,0,1,1,0,0
+Fred,1495476,Campeonato Acreano Sub-20,1,1,12,8,2,2
+Fred,1495476,Campeonato Brasileiro Sub-20,1,0,1,0,0,1
+Fred,1495476,Copinha,1,0,2,0,0,2
+Fred,1495476,Copa do Brasil Sub-17,2,0,2,0,0,2
+Dudu,1302356,Campeonato Pernambucano,0,0,0,0,0,0
+Dudu,1302356,Copa Pernambuco Sub-20,1,0,6,4,1,1
+Dudu,1302356,Campeonato Brasileiro Sub-20,0,0,0,0,0,0
+Dudu,1302356,Copa do Brasil,1,0,1,0,0,1
+Dudu,1302356,Copinha,1,0,3,1,0,2
+Dudu,1302356,Copa do Nordeste,0,0,0,0,0,0
+Dudu,1302356,Brasileirão Série C,0,0,0,0,0,0
+Dudu,1302356,Campeonato Pernambucano Sub-20,2,1,11,9,1,1
+Dudu,1302356,Campeonato Paulista Sub-20,1,0,1,0,1,0
+Dudu,1302356,Campeonato Pernambucano Sub-17,1,0,10,5,3,2
