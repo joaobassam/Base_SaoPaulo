@@ -130,7 +130,7 @@ Liga Paraguaia Apertura,15.0
 Liga Paraguaia Clausura,15.0
 Liga Polónia,15.0
 Liga Romena,15.0
-Liga Sueca Despromoção,15.0
+Liga Sueca Despromoção,10.0
 Liga Uruguaia,15.0
 Campeonato Chinês,15.0
 Liga Sérvia,15.0
@@ -169,7 +169,7 @@ Liga Lituana,10.0
 Liga Mexicana Ascenso Apertura,10.0
 Liga Sul Africana,10.0
 Liguilha 2ªLiga/Liga 3,10.0
-Premier League 2,0.0
+Premier League 2,1.0
 President´s Cup,10.0
 Primera División RFEF,10.0
 Qatar Emir Cup,10.0
@@ -342,51 +342,51 @@ Copa Governo do Estado de Sergipe,1.0
 Paulista Sub-23 Segunda Divisão,1.0
 Piauiense Série B,1.0
 Recopa Sul-Brasileira,1.0
-Brasileiro Sub-17,0.0
-Brasileiro Sub-20,0.0
-Campeonato Brasileiro de Aspirantes,0.0
-Campeonato Carioca Sub-20,0.0
-Campeonato Catarinense Júnior,0.0
-Campeonato Mineiro Júnior,0.0
-Campeonato Paulista Sub-20,0.0
+Brasileiro Sub-17,0.75
+Brasileiro Sub-20,1.0
+Campeonato Brasileiro de Aspirantes,1.0
+Campeonato Carioca Sub-20,0.75
+Campeonato Catarinense Júnior,0.5
+Campeonato Mineiro Júnior,0.5
+Campeonato Paulista Sub-20,0.75
 Copa do Brasil Futsal,0.0
-Copa do Brasil Sub-17,0.0
-Copa do Brasil Sub-20,0.0
-Copa do Nordeste Sub-20,0.0
-Copa Libertadores Sub-20,0.0
-Copa Rio Grande do Sul Sub-20,0.0
-Copa Santa Catarina Sub 21,0.0
-Copa São Paulo de Futebol Júnior,0.0
-Nacional Juniores A,0.0
-Nacional Sub-23,0.0
-Paulista Sub-17,0.0
-Supercopa do Brasil Sub-20,0.0
-Taça BH Sub-17,0.0
-Taça Revelação Sub-23,0.0
-Torneio de Abertura Liga Revelação Sub-23,0.0
-U21 Premier League Cup,0.0
-U21 Premier League International Cup,0.0
-UEFA Youth League,0.0
-Campeonato Pernambucano Sub-20,0.0
-Campeonato Pernambucano Sub-17,0.0
-Torneio Otávio Pinto Guimarães,0.0
-Campeonato Cearense Sub-20,0.0
-Campeonato Paulista Sub-15,0.0
-Supercopa do Brasil Sub-17,0.0
-Campeonato Gaúcho Sub-20,0.0
-Campeonato Mineiro Juvenil,0.0
-Campeonato Potiguar Sub-20,0.0
-Campeonato Sul-Mato-Grossense Sub-19,0.0
-Campeonato Baiano Sub-20,0.0
-Campeonato Paranaense Sub-20,0.0
-Campeonato Goiano Sub-20,0.0
-Copa Goiás Sub-20,0.0
-Nacional Juniores A 2ª Divisão,0.0
-Campeonato Paranaense Sub-17,0.0
-Campeonato Carioca Sub-17,0.0
-Copa Rio Sub-17,0.0
-Campeonato Gaúcho Juvenil A,0.0
-Copinha,0.0
+Copa do Brasil Sub-17,0.75
+Copa do Brasil Sub-20,1.0
+Copa do Nordeste Sub-20,0.5
+Copa Libertadores Sub-20,1.0
+Copa Rio Grande do Sul Sub-20,0.75
+Copa Santa Catarina Sub 21,0.5
+Copa São Paulo de Futebol Júnior,1.0
+Nacional Juniores A,0.5
+Nacional Sub-23,1.0
+Paulista Sub-17,0.5
+Supercopa do Brasil Sub-20,1.0
+Taça BH Sub-17,0.75
+Taça Revelação Sub-23,1.0
+Torneio de Abertura Liga Revelação Sub-23,1.0
+U21 Premier League Cup,1.0
+U21 Premier League International Cup,1.0
+UEFA Youth League,1.0
+Campeonato Pernambucano Sub-20,0.5
+Campeonato Pernambucano Sub-17,0.25
+Torneio Otávio Pinto Guimarães,0.5
+Campeonato Cearense Sub-20,0.5
+Campeonato Paulista Sub-15,0.25
+Supercopa do Brasil Sub-17,0.75
+Campeonato Gaúcho Sub-20,0.5
+Campeonato Mineiro Juvenil,0.25
+Campeonato Potiguar Sub-20,0.25
+Campeonato Sul-Mato-Grossense Sub-19,0.25
+Campeonato Baiano Sub-20,0.5
+Campeonato Paranaense Sub-20,0.5
+Campeonato Goiano Sub-20,0.5
+Copa Goiás Sub-20,0.5
+Nacional Juniores A 2ª Divisão,0.5
+Campeonato Paranaense Sub-17,0.25
+Campeonato Carioca Sub-17,0.5
+Copa Rio Sub-17,0.5
+Campeonato Gaúcho Juvenil A,0.25
+Copinha,1.0
 Copa Mercosul,30.0
 Taça dos Campeões CONCACAF,20.0
 Liga Dinamarquesa,10.0
@@ -436,3 +436,21 @@ Liga Tailandesa,5.0
 Liga Japonesa (100 anos),20.0
 Campeonato Paulista A2,7.5
 2ª Liga Coreana,10.0
+Copa Paraíba,1.0
+Supertaça Turca,10.0
+Liga Catari,15.0
+Taça do Emir Catari,5.0
+Liga Finlandesa,10.0
+Taça de Espanha,30.0
+Campeonato Acreano,5.0
+Taça da Áustria,10.0
+Campeonato Paulista A3,5.0
+Liga Maltesa,5.0
+Copa da Liga Inglesa,30.0
+Supertaça Cazaque,5.0
+Taça da Liga Israel,5.0
+Liga Armênia,5.0
+Taça da Arménia,5.0
+AF Lisboa Taça,1.0
+2ª Divisão Georgiana,5.0
+Taça da Geórgia,5.0
